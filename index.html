@@ -3,23 +3,168 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ross Boehme</title>
+<meta name="description" content="Seven ideas that changed my mind, the evidence behind them, and what would change it again.">
+<title>How I see the world | Ross Boehme</title>
 <style>
   :root { color-scheme: light dark; }
   body { max-width: 38rem; margin: 4rem auto; padding: 0 1.25rem; font: 1.05rem/1.6 system-ui, sans-serif; }
-  h1 { margin-bottom: 0; }
-  h2 { margin-top: 2.5rem; font-size: 1.2rem; }
-  li { margin-bottom: .5rem; }
+
+  h1 { font-size: 1.65rem; line-height: 1.25; margin: 2rem 0 .5rem; }
+  details { border-top: 1px solid color-mix(in srgb, CanvasText 23%, transparent); scroll-margin-top: 1rem; }
+  summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; cursor: pointer; padding: 1.1rem 0; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: '+'; font-size: 1.4rem; }
+  details[open] summary::after { content: '−'; }
+  summary:hover strong { text-decoration: underline; }
+  summary small { margin-bottom: .2rem; }
+  summary strong { display: block; line-height: 1.4; }
+  small { display: block; font-size: .9rem; line-height: 1.5; margin-top: .25rem; }
+  article p { margin: 0 0 1.25rem; }
+  aside, blockquote { margin: 1.5rem 0; border-left: 2px solid; padding-left: 1rem; }
+  aside b.next { margin-top: .9rem; }
+  aside b, cite { display: block; font-size: .92rem; }
+  blockquote { margin-top: 3rem; font-style: italic; }
+  cite { margin-top: .4rem; font-style: normal; }
+  button { font: inherit; font-size: .94rem; color: LinkText; padding: .4rem 0; margin-bottom: .5rem; background: none; border: none; text-decoration: underline; cursor: pointer; }
+  footer { font-size: .9rem; display: flex; justify-content: space-between; }
+  @media (max-width: 36rem) { body { margin: 2rem auto; } }
 </style>
 </head>
-<body>
-  <p>Ross Boehme</p>
-    <p><a href="/resume.pdf" target="_blank" rel="noopener">Resume</a></p>
-    <p><a href="mailto:ross.boehme@gmail.com">Email</a></p>
-    <p><a href="https://www.linkedin.com/in/rossboehme/" target="_blank" rel="noopener">LinkedIn</a></p>
-    <p><a href="https://github.com/rossboehme" target="_blank" rel="noopener">GitHub</a></p>
-    <p><a href="/presentations">Presentations</a></p>
-    <p><a href="/writingsamples">Writing samples</a></p>
-    <p><a href="/worldview">How I see the world</a></p>
+<body id="top">
+  <p><a href="/">Ross Boehme</a></p>
+  <main>
+    <h1>How I see the world</h1>
+    <p>Seven ideas that changed my mind, the evidence behind them, what I try to do differently, and what would change my mind again.</p>
+    <button id="all" hidden>Expand all</button>
+
+    <details id="perception">
+      <summary>
+        <span><small>Perception and reality</small><strong>What gets my attention can distort my sense of what’s common.</strong></span>
+      </summary>
+      <article>
+        <p><strong>Crime seems worse somewhere else.</strong> In October 2026, 46% of Americans told Gallup there was more crime nationally than a year earlier. Only 33% said so about their own area. The latest full-year FBI estimates, for 2025, show the violent crime rate down 9.3% and property crime down 12.4%. The periods don’t line up exactly, so I treat this as a clue about perception, not proof of an error.<small><a href="https://news.gallup.com/poll/716657/views-crime-remain-positive-years.aspx">Gallup, 2026</a> · <a href="https://www.fbi.gov/news/stories/violent-crime-falls-at-historic-rate-new-fbi-data-show">FBI, 2025 data</a></small></p>
+        <p><strong>Bad news wins clicks.</strong> In randomized tests on Upworthy, adding one negative word to an average-length headline increased its click-through rate by about 2.3%. The edge is small, but it gives publishers a reason to emphasize bad news even without a political agenda.<small><a href="https://doi.org/10.1038/s41562-023-01538-4">Robertson et al., 2023</a></small></p>
+        <p><strong>Familiarity can pass for truth.</strong> In experiments, repetition increased belief in false statements even when participants knew the correct answer. And once we believe something, we tend to favor evidence that confirms it.<small><a href="https://doi.org/10.1037/xge0000098">Fazio et al., 2015</a> · <a href="https://doi.org/10.1037/1089-2680.2.2.175">Nickerson, 1998</a></small></p>
+        <p><strong>The other side looks more extreme than it is.</strong> In a 2019 U.S. survey, Democrats and Republicans imagined that almost twice as many of their opponents held extreme views as actually did. The researchers decided which views counted as extreme.<small><a href="https://perceptiongap.us/">More in Common, 2019</a></small></p>
+        <aside><b>What I take from this</b>Before I say something is getting worse, I try to find a time series. Before I say what the other side believes, I try to find a poll that asked them.<b class="next">What would change my mind</b>Evidence that people’s sense of national trends usually tracks the data, or that heavy news readers judge those trends better than light ones.</aside>
+      </article>
+    </details>
+
+    <details id="progress">
+      <summary>
+        <span><small>Human progress</small><strong>I underestimate how much ordinary life has improved.</strong></span>
+      </summary>
+      <article>
+        <p><strong>Surviving childhood.</strong> Around 1800, more than a third of children worldwide probably died before turning five. By the 2020s, roughly 4% did. The older estimate is uncertain, but the scale of the change is hard to miss.<small><a href="https://ourworldindata.org/child-mortality-global-overview">Our World in Data, historical estimates</a> · <a href="https://ourworldindata.org/child-mortality">Child mortality series</a></small></p>
+        <p><strong>Extreme poverty.</strong> In 1990, roughly four in ten people lived below the equivalent of $3 a day in 2021 purchasing power. Recent estimates put the share near one in ten. Crossing that line still leaves a person very poor, about 826 million people haven’t crossed it, and progress has slowed.<small><a href="https://ourworldindata.org/nearly-one-in-ten-people-worldwide-still-live-in-extreme-poverty">Our World in Data, 2026</a></small></p>
+        <p><strong>Reading.</strong> Two centuries ago, roughly one adult in ten could read and write. Today almost nine in ten can.<small><a href="https://ourworldindata.org/literacy">Our World in Data, literacy</a></small></p>
+        <p><strong>Smallpox.</strong> A coordinated campaign of vaccination, case finding and containment led to the global eradication of smallpox, certified in 1980.<small><a href="https://www.who.int/emergencies/situations/smallpox">World Health Organization</a></small></p>
+        <aside><b>What I take from this</b>I want to know both how bad a problem is and which efforts have made it smaller. The second question gives me a reason to keep trying.<b class="next">What would change my mind</b>A lasting reversal in these measures, or good evidence that the gains came at a cost, such as climate damage, that outweighs them.</aside>
+      </article>
+    </details>
+
+    <details id="institutions">
+      <summary>
+        <span><small>Economics and institutions</small><strong>The rules change what it pays to do.</strong></span>
+      </summary>
+      <article>
+        <p><strong>Prices carry information.</strong> If tin becomes scarce, a higher price gives thousands of buyers a reason to use less. They can adapt without knowing whether a mine closed or someone found a new use for tin. Secure ownership matters too: people invest more readily when they expect to keep the gains. Cause can also run the other way, since farmers sometimes improve land to strengthen their claim to it.<small><a href="https://www.econlib.org/library/Essays/hykKnw.html">Hayek, 1945</a> · <a href="https://doi.org/10.1086/262008">Besley, 1995</a></small></p>
+        <p><strong>Trade can benefit the better producer, too.</strong> Even if one country can make both goods with less labor, each can gain by specializing in the good it gives up less to produce. The gains can be unevenly distributed within each country.<small><a href="https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Trade">IMF, Comparative advantage</a></small></p>
+        <p><strong>A price can leave costs out.</strong> A factory can save money by discharging waste into a river. People downstream pick up the cost. That gap between private and public costs is an externality.<small><a href="https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Externalities">IMF, Externalities</a></small></p>
+        <p><strong>Neighbors can govern shared resources.</strong> Elinor Ostrom documented communities that devised and enforced their own rules for managing fisheries, forests and irrigation systems. Who can use a resource and who monitors it both matter.<small><a href="https://www.nobelprize.org/uploads/2018/06/press-7.pdf">Nobel Prize, 2009</a></small></p>
+        <p><strong>Small differences compound.</strong> With 2% annual growth, real income reaches 2.69 times its starting level after 50 years. At 3%, it reaches 4.38 times. That’s why I care about rules that shift long-run growth even slightly.</p>
+        <aside><b>What I take from this</b>When I weigh a policy, I ask who gains, who pays and how people will change their behavior once the rule takes effect.<b class="next">What would change my mind</b>Repeated, well-studied cases where the incentives changed and behavior didn’t.</aside>
+      </article>
+    </details>
+
+    <details id="opportunity">
+      <summary>
+        <span><small>Luck, opportunity and human potential</small><strong>Success tells me less about merit than I used to think.</strong></span>
+      </summary>
+      <article>
+        <p><strong>Brothers earn alike.</strong> In U.S. research, the correlation between brothers’ earnings was 0.49, the same as for their heights. Put another way, about half the variation in earnings traces to things brothers share. The number can’t say how much of that is genes, family life or neighborhood.<small><a href="https://www.chicagofed.org/publications/chicago-fed-letter/2004/december-209">Mazumder, Chicago Fed, 2004</a></small></p>
+        <p><strong>Where you grow up matters.</strong> In a randomized U.S. housing experiment, children whose families used a voucher to move to a lower-poverty neighborhood before they turned 13 earned about 31% more in their mid-twenties. Older children didn’t gain. A separate study found that places with more friendships across income groups tended to have greater upward mobility. That second result is a correlation.<small><a href="https://doi.org/10.1257/aer.20150572">Chetty, Hendren &amp; Katz, 2016</a> · <a href="https://doi.org/10.1038/s41586-022-04996-4">Chetty et al., 2022</a></small></p>
+        <p><strong>Talent can go undiscovered.</strong> U.S. children from the top 1% of the income distribution were about ten times as likely to become patent inventors as children from families below the median. The gap persisted among children with similar early math scores, so measured ability doesn’t fully explain it.<small><a href="https://doi.org/10.1093/qje/qjy028">Bell et al., 2019</a></small></p>
+        <p><strong>Popularity feeds on itself.</strong> Researchers gave separate groups the same songs. When listeners could see previous download counts, the hits pulled further ahead, and which songs became hits varied more across groups.<small><a href="https://doi.org/10.1126/science.1121066">Salganik, Dodds &amp; Watts, 2006</a></small></p>
+        <p><strong>Practice leaves a lot unexplained.</strong> In one meta-analysis, deliberate practice accounted for 18% of the variation in sports performance. Critics who applied a stricter definition of practice found that it explained more. Either way, that’s a comparison across people. It says little about how much faster I could run a mile with another year of training.<small><a href="https://doi.org/10.1177/0956797614535810">Macnamara et al., 2014</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6824411/">Ericsson &amp; Harwell, 2019</a></small></p>
+        <aside><b>What I take from this</b>I try to be demanding about my own effort and cautious about inferring someone else’s effort from where they finished.<b class="next">What would change my mind</b>Evidence that the gaps between rich and poor children mostly disappear once early ability and effort are measured well.</aside>
+      </article>
+    </details>
+
+    <details id="wellbeing">
+      <summary>
+        <span><small>Relationships, health and well-being</small><strong>I give too little weight to small acts of connection.</strong></span>
+      </summary>
+      <article>
+        <p><strong>The liking gap.</strong> After a conversation with someone new, people tended to underestimate how much the other person liked them. In separate experiments, commuters who chatted with a stranger enjoyed the trip more than those assigned to keep to themselves.<small><a href="https://doi.org/10.1177/0956797618783714">Boothby et al., 2018</a> · <a href="https://doi.org/10.1037/a0037323">Epley &amp; Schroeder, 2014</a></small></p>
+        <p><strong>The thank-you note.</strong> People writing letters of gratitude underestimated how happy recipients would feel and overestimated how awkward the exchange would be.<small><a href="https://doi.org/10.1177/0956797618772506">Kumar &amp; Epley, 2018</a></small></p>
+        <p><strong>The view from inside a relationship.</strong> Across 43 studies of couples, perceived commitment, appreciation and conflict were among the strongest predictors of current relationship quality. Predicting whose relationship would improve or deteriorate proved much harder.<small><a href="https://doi.org/10.1073/pnas.1917036117">Joel et al., 2020</a></small></p>
+        <p><strong>Social ties and survival.</strong> Across 148 studies, people with stronger social relationships had about 50% higher odds of surviving the follow-up period. Some of that may run in reverse, because illness can shrink a social life.<small><a href="https://doi.org/10.1371/journal.pmed.1000316">Holt-Lunstad et al., 2010</a></small></p>
+        <p><strong>The first steps count for a lot.</strong> A 2025 review linked 7,000 daily steps with a 47% lower rate of death during follow-up compared with 2,000 steps. Broader research finds especially large gains when people go from inactive to somewhat active. Sicker people also walk less, so walking may not explain the whole gap.<small><a href="https://pubmed.ncbi.nlm.nih.gov/40713949/">Ding et al., 2025</a> · <a href="https://doi.org/10.1136/bjsports-2022-105669">Garcia et al., 2023</a></small></p>
+        <p><strong>What money buys.</strong> In U.S. data, day-to-day happiness rose with income for most people. For the least happy fifth, it leveled off around $100,000. That’s a correlation. In a separate experiment, people reported greater happiness after buying something that saved them time than after buying a material item.<small><a href="https://doi.org/10.1073/pnas.2208661120">Killingsworth et al., 2023</a> · <a href="https://doi.org/10.1073/pnas.1706541114">Whillans et al., 2017</a></small></p>
+        <aside><b>What I take from this</b>When I’m on the fence about sending a note, I send it. A walk with a friend is one of the easiest things to put on my calendar and one of the last I want to cut.<b class="next">What would change my mind</b>Large, preregistered experiments in which reaching out left people no better off, or recipients mostly found it unwelcome.</aside>
+      </article>
+    </details>
+
+    <details id="decisions">
+      <summary>
+        <span><small>Decision-making, risk and impact</small><strong>I make better decisions when I ask “compared with what?”</strong></span>
+      </summary>
+      <article>
+        <p><strong>How much good can the same dollar do?</strong> Asked to compare the best global poverty charities with an average one, lay respondents gave a median estimate of 1.5 times as effective. The median among 45 experts was 100 times. Those are judgments, not measurements, but even a much smaller gap would make where I give matter a great deal.<small><a href="https://www.cambridge.org/core/journals/judgment-and-decision-making/article/donors-vastly-underestimate-differences-in-charities-effectiveness/B7455AC3708440D10454BA2FD6B3F332">Caviola et al., 2020</a></small></p>
+        <p><strong>How rare is a jackpot?</strong> One Powerball play has about a 1 in 292 million chance of winning the jackpot. Picture 292 million people each driving two miles to buy one. At the average U.S. fatality rate, you’d expect about seven road deaths and one winning ticket.<small><a href="https://www.powerball.com/POWERBALL-PRIZE-CHART">Powerball prize chart</a> · <a href="https://www.iihs.org/research-areas/fatality-statistics/detail">IIHS, 2024</a></small></p>
+        <p><strong>How common was it to begin with?</strong> Imagine 100 defective parts in a batch of 10,000. A scanner catches 99% of defects and mistakenly flags 1% of good parts. It flags 99 bad parts and 99 good ones. A flagged part has just a 50% chance of being defective.</p>
+        <p><strong>Would I start this project today?</strong> Past spending can make people more willing to keep investing in a losing project. The useful comparison is between what I can still get out of it and what else I could do with my next hour or dollar.<small><a href="https://doi.org/10.1016/0749-5978(85)90049-4">Arkes &amp; Blumer, 1985</a></small></p>
+        <p><strong>How long did it take last time?</strong> People underestimate completion times even for familiar tasks. My track record is usually a better guide than my plan.<small><a href="https://doi.org/10.1037/0022-3514.67.3.366">Buehler et al., 1994</a></small></p>
+        <p><strong>Can forecasting be learned?</strong> In a geopolitical forecasting tournament, training in probability and working in teams both improved accuracy.<small><a href="https://doi.org/10.1177/0956797614524255">Mellers et al., 2014</a></small></p>
+        <aside><b>What I take from this</b>I try to put a number on my prediction before I know the outcome. It makes it much harder to convince myself afterward that I knew all along.<b class="next">What would change my mind</b>Evidence that people who write down forecasts and score them decide no better than people who don’t.</aside>
+      </article>
+    </details>
+
+    <details id="philosophy">
+      <summary>
+        <span><small>Personal philosophy</small><strong>I want to know what would change my mind.</strong></span>
+      </summary>
+      <article>
+        <p><strong>Give the other side a fair hearing.</strong> I want to be able to explain the strongest objection to my view in terms a thoughtful opponent would recognize. John Stuart Mill’s argument for hearing dissent is the standard I keep coming back to.<small><a href="https://www.gutenberg.org/ebooks/34901">Mill, On Liberty, chapter II</a></small></p>
+        <p><strong>Treat a single study as a starting point.</strong> In a project replicating 100 psychology studies, 97% of the original results were statistically significant, compared with 36% of replications. That doesn’t mean 64% were false. I look for independent evidence and ask whether the effect is big enough to matter. Several findings on this page rest on one or two studies, and I hold those more loosely.<small><a href="https://doi.org/10.1126/science.aac4716">Open Science Collaboration, 2015</a> · <a href="https://doi.org/10.1080/00031305.2016.1154108">American Statistical Association, 2016</a></small></p>
+        <p><strong>Trust intuition where it gets useful feedback.</strong> A predictable environment and repeated chances to learn from mistakes make expertise more credible. I put more stock in a runner’s feel for pace than in a confident prediction about next year’s economy.<small><a href="https://doi.org/10.1037/a0016755">Kahneman &amp; Klein, 2009</a></small></p>
+        <p><strong>Be skeptical of the cure after a terrible day.</strong> An unusually bad performance often includes a little bad luck. Even if nothing changes, the next performance is likely to be closer to average. That’s regression to the mean.<small><a href="https://doi.org/10.1136/bmj.308.6942.1499">Bland &amp; Altman, 1994</a></small></p>
+        <p><strong>Separate the decision from the result.</strong> A good bet can lose. To judge the decision fairly, I try to reconstruct what I knew at the time and what my alternatives were.<small><a href="https://doi.org/10.1037/0022-3514.54.4.569">Baron &amp; Hershey, 1988</a></small></p>
+        <aside><b>What I take from this</b>Each section above ends with the evidence that would make me rewrite it. If I can’t name any, I’m holding a loyalty, not a conclusion.</aside>
+      </article>
+    </details>
+  </main>
+<blockquote>“He who knows only his own side of the case knows little of that.”<cite>John Stuart Mill, <a href="https://www.gutenberg.org/ebooks/34901">On Liberty</a> (1859)</cite></blockquote>
+<footer>Updated December 2026<a href="#top">Back to top</a></footer>
+
+<script>
+  const toggle = document.getElementById('all');
+  const sections = Array.from(document.querySelectorAll('details'));
+  const expanded = () => sections.every(section => section.open);
+
+  function updateButton() {
+    toggle.textContent = expanded() ? 'Collapse all' : 'Expand all';
+  }
+
+  function openLinkedSection() {
+    const section = document.getElementById(location.hash.slice(1));
+    if (section && section.matches('details')) {
+      section.open = true;
+      section.scrollIntoView();
+    }
+  }
+
+  toggle.hidden = false;
+  toggle.addEventListener('click', () => {
+    const open = !expanded();
+    sections.forEach(section => section.open = open);
+    updateButton();
+  });
+  sections.forEach(section => section.addEventListener('toggle', updateButton));
+  window.addEventListener('hashchange', openLinkedSection);
+  openLinkedSection();
+  updateButton();
+</script>
 </body>
 </html>
